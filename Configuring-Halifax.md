@@ -13,3 +13,5 @@ Open the config.php.dist file and enter your database username, your database na
 
 6. Remove the .dist prefix from the config.php.dist file so that its name is just config.php
 
+Make sure that your config.php file remains in the **/lib** directory.  
+
