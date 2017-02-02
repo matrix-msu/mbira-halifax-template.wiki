@@ -7,11 +7,11 @@ Open the config.php.dist file and enter your database username, your database na
 
 3. Enter the project email in to the config.php.dist file
 
-4. If you have a preferred web map provider (Mapbox, Stamen, etc), enter the relevant information into the config.php.dist file.  If you do not have a preferred web map provider, please follow the instructions in the config.php.dist file to use OpenStreetMap 
+4. If you have a preferred web map provider ([Mapbox](https://www.mapbox.com/), [Stamen](http://maps.stamen.com/#terrain/12/37.7706/-122.3782), etc), enter the relevant information into the config.php.dist file.  If you do not have a preferred web map provider, please follow the instructions in the config.php.dist file to use OpenStreetMap 
 
 5. When you are finished editing the config.php.dist file, save it.
 
-6. Remove the .dist prefix from the config.php.dist file so that its name is just config.php
+6. Remove .dist from the config.php.dist file so that its name is just config.php
 
 Make sure that your config.php file remains in the **/lib** directory.  
 
