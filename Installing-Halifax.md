@@ -6,5 +6,5 @@ To install Halifax:
 2. Navigate to the public web folder where you want your mbira website to be located
 3. Run the following command:
 
-    `git clone —recursive https://github.com/matrix-msu/mbira-halifax-template.git .`
+    `git clone --recursive https://github.com/matrix-msu/mbira-halifax-template.git .`
 
