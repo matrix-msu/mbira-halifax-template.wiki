@@ -10,5 +10,5 @@ To install Halifax:
 
 By including "--recursive," the repository's required submodule will be included in the template files pulled from GitHub. The space+period at the end of the command ensures that the files are pulled into your current folder. 
 
-Once the template files are in the proper folder on your server, you need to [configure Halifax](https://github.com/matrix-msu/mbira-halifax-template/wiki/Configuring-Halifax) so that it connects to your mbira installation and displays your projects content (exhibits, locations, areas, etc)
+Once the template files are in the proper folder on your server, you need to [configure Halifax](https://github.com/matrix-msu/mbira-halifax-template/wiki/Configuring-Halifax) so that it connects to your mbira installation and displays your project's content (exhibits, locations, areas, etc)
 
