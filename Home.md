@@ -2,6 +2,6 @@ Halifax is one of two (the other being [Cusco](https://github.com/matrix-msu/mbi
 
 Halifax will not function unless you've installed the mbira authoring plugin (directions for which can be found [here](https://github.com/matrix-msu/mbira-plugin/wiki/How-to-install-the-MBira-plugin)) 
 
-The Halifax template files must be placed in a web accessible folder on your server.  
+The Halifax template files must be placed in a web accessible folder on your server (because Halifax and Cusco are just websites).  
 
 Currently, all components of the mbira platform ([mbira authoring plugin](https://github.com/matrix-msu/mbira-plugin), Halifax web template, and [Cusco web template](https://github.com/matrix-msu/mbira-cusco-template)) are in public beta.  Any bugs, issues, or questions should be submitted via the appropriate repository on GitHub.
